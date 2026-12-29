@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import Eyebrow from "../../Eyebrow";
+// import Eyebrow from "../../Eyebrow";
 
 interface HeroProps {
   videoSrc?: string;

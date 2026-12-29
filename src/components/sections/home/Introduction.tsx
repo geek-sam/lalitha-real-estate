@@ -1,4 +1,4 @@
-import Eyebrow from "../../Eyebrow";
+// import Eyebrow from "../../Eyebrow";
 
 const metrics = [
   {
