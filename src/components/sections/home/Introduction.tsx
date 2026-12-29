@@ -30,8 +30,8 @@ const Introduction = () => {
       className="
         relative overflow-hidden
         bg-[var(--color-bg-primary)]
-        py-[var(--section-space-lg)]
-        lg:py-[var(--section-space-xl)]
+        py-[var(--section-space-md)]
+        lg:py-[var(--section-space-lg)]
       "
     >
       <div

@@ -13,7 +13,7 @@ const FeaturedProperties = () => {
     .filter((project) => project !== undefined);
 
   return (
-    <section className="py-14 md:py-16 px-[var(--page-gutter)] bg-[var(--color-bg-primary)]">
+    <section className="py-[var(--section-space-lg)] px-[var(--page-gutter)] bg-[var(--color-bg-secondary)]">
       <div className="max-w-[var(--container-width)] mx-auto">
         {/* SECTION HEADER */}
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8 mb-14 md:mb-16">
